@@ -1,0 +1,12 @@
+*.txt
+*.csv
+*.log
+# This contains secrets, only commit the sample one
+config.js
+.DS_Store
+node_modules/
+.idea/
+data_persistence/*
+input_data/*
+/impls/nameless_service/database/queries/sandbox/
+/impls/nameless_service/database/queries/temp_*

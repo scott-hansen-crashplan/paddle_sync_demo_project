@@ -1,0 +1,16 @@
+{
+  "name": "scott-hansen-demo",
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Demo project originally for syncing Paddle with downstream services in test environment.",
+  "main": "entrypoints/sync_with_nameless_service.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "scott.hansen@<redacted>.com",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "1.13.5",
+    "pretty-ms": "^9.3.0"
+  }
+}
